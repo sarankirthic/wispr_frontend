@@ -1,0 +1,1 @@
+# wispr_frontend
